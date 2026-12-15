@@ -1,6 +1,6 @@
-# Airbnb Clone - Node.js, Express & MongoDB
+# Rental-Booking Platform
 
-A full-stack Airbnb-style rental platform with separate **guest** and **host** roles. Hosts can list, edit and delete properties with photos; guests can browse stays, view details and save favourites.
+A full-stack rental booking platform built with Node.js, Express and MongoDB, with separate **guest** and **host** roles. Hosts can list, edit and delete properties with photos; guests can browse stays, view details and save favourites.
 
 > **Live demo:** _add your deployed link here_
 
